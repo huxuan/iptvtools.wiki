@@ -6,7 +6,9 @@ HEIGHT is a dominant factor of stream quality, where 1080 in height means 1080p.
 
 [CONFIG](https://github.com/huxuan/iptvtools/blob/master/config.json) is a customized configuration to unify `title` and `id`. `title` is the exact title which will be shown and the `id` is used for potential match with the template. A general idea is to make the `id` as simple as possible so they will have a high possibility to match, though there might be some false positive cases. So, `id_unifiers` can be treated as a further simplification of `titile_unifier`. 
 
-For example, entry `"-": ""` will replace `CCTV-1` to `CCTV1`. A whole replacement is also possible, as `"BTV冬奥纪实": "北京纪实"` will match the whole of `BTV冬奥纪实` and replace it with `北京纪实`.
+For example, entry `"-": ""` will convert `CCTV-1` to `CCTV1`, entry `"＋": "+"` will convert `CCTV-5＋` to `CCTV-5+`. A whole replacement is also possible, as `"BTV冬奥纪实": "北京纪实"` will match the whole of `BTV冬奥纪实` and replace it with `北京纪实`.
+
+Please be caution about using too many of them since this simplified strategy is just for some basic requirement. Some entries may lead to some unexpected changes. For example, entry `"CCTV-1": "中央1套"` will convert `CCTV-11` to `中央1套1`. So, in generally, only keep those necessary entries and keep it as simple as possible.
 
 ## INPUT
 

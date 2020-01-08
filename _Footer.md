@@ -1,1 +1,1 @@
-https://github.com/huxuan/iptvtools.wiki.git
+https://gist.github.com/sdhzdmzzl/93cf74947770066743fff7c7f4fc5820 # Only for Beijing Unicom

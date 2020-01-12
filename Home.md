@@ -1,4 +1,4 @@
-Welcome to the iptvtools wiki!
+Welcome to the IPTVTools wiki!
 
 - [Well‐maintained playlists](https://github.com/huxuan/iptvtools/wiki/Well%E2%80%90maintained-playlists)
 - [Well‐maintained templates & EPGs](https://github.com/huxuan/iptvtools/wiki/Well%E2%80%90maintained-templates-&-EPGs)

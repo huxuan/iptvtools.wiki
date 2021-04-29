@@ -1,6 +1,6 @@
 ```shell
 iptv-filter \
--i https://gist.githubusercontent.com/sdhzdmzzl/93cf74947770066743fff7c7f4fc5820/raw/0be4160f4024320f23daad65bce79e606da47995/bj-unicom-iptv.m3u \
+-i https://gist.githubusercontent.com/sdhzdmzzl/93cf74947770066743fff7c7f4fc5820/raw/db7111096081f1a1d917577e83e3835dac9bac54/bj-unicom-iptv.m3u \
 -t http://epg.51zmt.top:8000/test.m3u
 ```
 
@@ -8,7 +8,7 @@ iptv-filter \
 
 ```shell
 iptv-filter \
--i https://gist.githubusercontent.com/sdhzdmzzl/93cf74947770066743fff7c7f4fc5820/raw/0be4160f4024320f23daad65bce79e606da47995/bj-unicom-iptv.m3u \
+-i https://gist.githubusercontent.com/sdhzdmzzl/93cf74947770066743fff7c7f4fc5820/raw/db7111096081f1a1d917577e83e3835dac9bac54/bj-unicom-iptv.m3u \
 -t http://epg.51zmt.top:8000/test.m3u \
 -u http://192.168.0.1:8888
 ```
